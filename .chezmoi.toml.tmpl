@@ -1,0 +1,4 @@
+{{- $codeRemoteHost := promptStringOnce . "codeRemoteHost" "Default SSH host for code-remote" -}}
+
+[data]
+    codeRemoteHost = {{ $codeRemoteHost | quote }}

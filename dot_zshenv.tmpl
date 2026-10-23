@@ -1,0 +1,3 @@
+{{ with get . "codeRemoteHost" -}}
+export CODE_REMOTE_HOST={{ . | quote }}
+{{ end -}}
