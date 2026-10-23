@@ -44,3 +44,4 @@ export PATH="$PATH:$HOME/.local/bin"
 # Global justfile (~/.config/just/justfile); plain `just` keeps finding the
 # nearest project justfile as usual.
 alias justg='just -g'
+alias code-remote='just -g vscode::remote'
